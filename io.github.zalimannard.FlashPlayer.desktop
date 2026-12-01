@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Flash Player (Adwaita)
+GenericName=Flash Player
+Comment=Play local SWF games and animations
+Comment[ru]=Игры и анимация в формате SWF
+Exec=flash-adwaita %F
+Icon=io.github.zalimannard.FlashPlayer
+Terminal=false
+StartupNotify=true
+Categories=GNOME;GTK;AudioVideo;Player;
+MimeType=application/vnd.adobe.flash.movie;application/x-shockwave-flash;

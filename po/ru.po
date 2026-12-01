@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "About Flash Player"
+msgstr "О приложении"
+
+msgid "Choose a local SWF file."
+msgstr "Выбери локальный файл SWF."
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Could not open movie"
+msgstr "Не удалось открыть файл"
+
+msgid "Could not save recent files."
+msgstr "Не удалось сохранить список недавних файлов."
+
+msgid "Flash movies"
+msgstr "Файлы Flash"
+
+msgid "Fullscreen"
+msgstr "На весь экран"
+
+msgid "Local SWF playback with Ruffle 0.8.0."
+msgstr "Воспроизведение локальных файлов SWF с помощью Ruffle 0.8.0."
+
+msgid "Main menu"
+msgstr "Главное меню"
+
+msgid "Mute"
+msgstr "Выключить звук"
+
+msgid "Open a File…"
+msgstr "Открыть файл…"
+
+msgid "Open a Flash game or animation."
+msgstr "Открой игру или анимацию в формате SWF."
+
+msgid "Open a SWF file"
+msgstr "Открыть файл SWF"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Press Esc to leave fullscreen"
+msgstr "Esc — выйти из полноэкранного режима"
+
+msgid "Recent files"
+msgstr "Недавние файлы"
+
+msgid "Remove from recent files"
+msgstr "Убрать из недавних"
+
+msgid "Restart movie"
+msgstr "Начать сначала"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "The movie did not finish loading."
+msgstr "Файл не удалось загрузить за отведённое время."
+
+msgid "The playback engine stopped."
+msgstr "Движок воспроизведения завершил работу."
+
+msgid "This file does not contain a SWF movie."
+msgstr "В этом файле нет содержимого SWF."
+
+msgid "Unmute"
+msgstr "Включить звук"
+
+msgid "Open"
+msgstr "Открыть"
